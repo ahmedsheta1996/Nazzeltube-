@@ -1,0 +1,6 @@
+{
+  "name": "سناب لو | SnapLoad",
+  "description": "تطبيق عربي سريع وخالٍ من الإعلانات لتحميل وتنظيم الفيديوهات والصوتيات وحفظ حالات واتساب من يوتيوب وتيك توك وإنستجرام وفيسبوك مع مقارنة شاملة لأبرز المنافسين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

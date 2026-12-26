@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0D1117"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#161B22" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="6"/>
+  <g transform="translate(256 256)">
+    <!-- Bold Amber Download + Play Chevron Emblem -->
+    <rect x="-46" y="-118" width="92" height="122" rx="22" fill="#F59E0B"/>
+    <path d="M-112 -8 L0 108 L112 -8 Z" fill="#F59E0B"/>
+    <rect x="-112" y="118" width="224" height="30" rx="15" fill="#FBBF24"/>
+  </g>
+</svg>
